@@ -1,0 +1,10 @@
+# Virtual environments
+tfenv/
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
